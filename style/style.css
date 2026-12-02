@@ -1,0 +1,123 @@
+/* *{
+    margin: 0px;
+} */
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f7f1ff;
+}
+
+header {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    position: fixed;
+    left: 0;
+    top: 0;
+    width: 100%;
+    background-color: #1c0041;
+    color: white;
+    z-index: 20;
+}
+
+header::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+
+    background-image: url("../assets/png/swirlingpattern.png");
+    background-size: 500px;
+
+    opacity: 0.2;
+    z-index: -1;
+}
+
+header h1 {
+    font-size: 50px;
+}
+
+header p {
+    margin-top: 0px;
+    margin-bottom: 10px;
+}
+
+nav {
+    position: fixed;
+    left: 0;
+    top: 177px;
+    width: 100%;
+    background: linear-gradient(to right, #2097e6, #3bc7ff, #2097e6);
+    color: white;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 4px 10px 7px rgba(0, 0, 0, 0.2);
+}
+
+nav a {
+    text-decoration: none;
+    transition: all 0.3s ease;
+    color: white;
+}
+
+nav a:hover {
+    transform: scale(1.1);
+}
+
+nav a:active {
+    transform: scale(0.9);
+}
+
+nav p {
+    margin: 5px 10px;
+}
+
+main {
+    margin: 10px;
+}
+
+main p {
+    margin: 10px 0px;
+}
+
+fieldset {
+    margin-bottom:10px;
+    padding-bottom:0px;
+    border: 2px solid #d94141;
+    border-radius: 10px;
+}
+
+input, select {
+    background-color: #fdfcff;
+    padding: 5px;
+    border: 1px solid #c8b5e0;
+    border-radius: 5px;
+}
+
+button {
+    background-color: #1c0041;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    padding: 10px 15px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+button:hover {
+    transform: scale(1.05);
+    filter: brightness(1.5);
+}
+
+button:active {
+    transform: scale(0.95);
+    filter: brightness(0.5);
+}
+
+.alinhado {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+}

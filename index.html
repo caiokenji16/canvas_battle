@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Canvas Battle</title>
+    <link rel="stylesheet" href="style/style.css">
+    <link rel="icon" type="image/png" href="assets/png/logo.png">
+</head>
+
+<body>
+    <header>
+        <div class="alinhado">
+            <img src="assets/png/logo_canvas_battle.png" alt="Logo Canvas Battle" width="150px">
+            <h1>Canvas Battle</h1>
+        </div>
+        <p>Escolha sua classe. Compartilhe sua arte. Entre na batalha!</p>
+    </header>
+    <nav>
+        <a href="#">Início</a>
+        <p>|</p>
+        <a href="#">Explore</a>
+        <p>|</p>
+        <a href="#">Login</a>
+        <p>|</p>
+        <a href="https://NoemyPina.github.io/">Cadastro</a>
+        <p>|</p>
+        <a href="#">Escolha sua Classe</a>
+        <p>|</p>
+        <a href="https://heloisasdomingues.github.io/redesocial">Página da Heloisa</a>
+    </nav>
+    <br><br><br><br><br><br><br><br><br><br><br>
+    <main>
+        <h2>Avalie uma obra de arte!</h2>
+        <form action="salvar.php" method="POST">
+            <fieldset>
+                <p>
+                    <label for="id">ID da obra de arte:</label>
+                    <input type="number" id="id" name="id" required>
+                </p>
+                <p>
+                    <label for="meio">Meio da obra:</label>
+                    <select id="meio" name="meio" required>
+                        <option value="">Selecione uma opção</option>
+                        <option value="tradicional">Tradicional</option>
+                        <option value="digital">Digital</option>
+                    </select>
+                </p>
+                <p>
+                    <label for="finalizacao">Nível de finalização:</label>
+                    <select id="finalizacao" name="finalizacao" required>
+                        <option value="">Selecione uma opção</option>
+                        <option value="esboco">Esboço</option>
+                        <option value="artefinal">Arte final</option>
+                        <option value="colorido">Colorido</option>
+                        <option value="sombreado">Sombreado</option>
+                    </select>
+                </p>
+                <p>
+                    <label for="fundo">Fundo:</label>
+                    <select id="fundo" name="fundo" required>
+                        <option value="">Selecione uma opção</option>
+                        <option value="cor">Cor sólida/gradiente</option>
+                        <option value="objetos">Objetos simples</option>
+                        <option value="completo">Cenário completo</option>
+                    </select>
+                </p>
+                <p>
+                    <label for="animado">A obra é animada?</label>
+                </p>
+                <p>
+                    <input type="radio" id="sim" name="animado" value="true" required>
+                    <label for="sim">Sim</label>
+                    <input type="radio" id="nao" name="animado" value="false">
+                    <label for="nao">Não</label>
+                </p>
+            </fieldset>
+            <button type="submit">Enviar Avaliação</button>
+        </form>
+    </main>
+</body>
+
+</html>
